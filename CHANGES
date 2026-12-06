@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-MEG FIF conversion (header-anonymized from CTF .ds, 36 subjects, 108 runs) from GIN 10.12751/g-node.nb35ss.

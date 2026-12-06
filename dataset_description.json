@@ -1,0 +1,31 @@
+{
+  "Name": "Cortical Oscillatory Dysfunction in Parkinson Disease During Movement Activation and Inhibition",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Elizabeth Disbrow",
+    "Leighton Hinkley"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Written consent from each participant was obtained prior to the experiment and procedures were approved by the Institutional Review Board on Human Subjects Research at the University of California, Davis."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0257711"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.gin.g-node.org/10.12751/g-node.nb35ss",
+      "DOI": "10.12751/g-node.nb35ss"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

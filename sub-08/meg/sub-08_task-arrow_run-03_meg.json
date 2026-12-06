@@ -1,0 +1,29 @@
+{
+  "TaskName": "Arrow Response Initiation and Inhibition",
+  "Manufacturer": "CTF",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 1200.0,
+  "SoftwareFilters": {
+    "SpatialCompensation": {
+      "GradientOrder": 0
+    }
+  },
+  "RecordingDuration": 1326.0425,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": true,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 272,
+  "MEGREFChannelCount": 29,
+  "ContinuousHeadLocalization": false,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 3,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Visual arrow cue/target task requiring un-cued movement activation or cued movement inhibition (Disbrow et al., 2022).",
+  "ManufacturersModelName": "CTF-275",
+  "InstitutionName": "University of California, San Francisco"
+}

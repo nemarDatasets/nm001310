@@ -1,0 +1,48 @@
+{
+  "onset": {
+    "Description": "Event onset time imported from CTF MarkerFile.mrk / stimulus channel",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Event marker duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "Zero-indexed sample index in 1200 Hz MEG recording",
+    "LongName": "Event sample"
+  },
+  "value": {
+    "Description": "MNE-BIDS integer event code mapped to trial_type",
+    "LongName": "Event marker value",
+    "Levels": {
+      "1": "not documented upstream",
+      "2": "not documented upstream",
+      "3": "not documented upstream",
+      "4": "not documented upstream",
+      "5": "not documented upstream",
+      "6": "not documented upstream",
+      "7": "not documented upstream",
+      "8": "Tr5",
+      "9": "Tr6"
+    }
+  },
+  "trial_type": {
+    "Description": "CTF MarkerFile.mrk trigger / marker label",
+    "Levels": {
+      "Tr18": "CTF digital stimulus/response trigger marker recorded in MarkerFile.mrk (exact code mapping not documented in GIN archive)",
+      "Tr19": "CTF digital stimulus/response trigger marker recorded in MarkerFile.mrk (exact code mapping not documented in GIN archive)",
+      "Tr2": "CTF digital stimulus/response trigger marker recorded in MarkerFile.mrk (exact code mapping not documented in GIN archive)",
+      "Tr21": "CTF digital stimulus/response trigger marker recorded in MarkerFile.mrk (exact code mapping not documented in GIN archive)",
+      "Tr22": "CTF digital stimulus/response trigger marker recorded in MarkerFile.mrk (exact code mapping not documented in GIN archive)",
+      "Tr23": "CTF digital stimulus/response trigger marker recorded in MarkerFile.mrk (exact code mapping not documented in GIN archive)",
+      "Tr30": "CTF digital stimulus/response trigger marker recorded in MarkerFile.mrk (exact code mapping not documented in GIN archive)",
+      "Tr32": "CTF digital stimulus/response trigger marker recorded in MarkerFile.mrk (exact code mapping not documented in GIN archive)",
+      "Tr5": "CTF digital stimulus/response trigger marker recorded in MarkerFile.mrk (exact code mapping not documented in GIN archive)",
+      "Tr6": "CTF digital stimulus/response trigger marker recorded in MarkerFile.mrk (exact code mapping not documented in GIN archive)",
+      "Tr7": "CTF digital stimulus/response trigger marker recorded in MarkerFile.mrk (exact code mapping not documented in GIN archive)"
+    },
+    "LongName": "Event category"
+  }
+}

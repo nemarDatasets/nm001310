@@ -1,0 +1,11 @@
+{
+  "age": {
+    "Description": "Per-subject age (not published in upstream GIN repository)"
+  },
+  "sex": {
+    "Description": "Per-subject biological sex (not published in upstream GIN repository)"
+  },
+  "group": {
+    "Description": "Cohort group (18 Parkinson disease patients on medication and 18 healthy controls reported in aggregate by Disbrow et al., 2022; per-subject labels not stored in GIN repository)"
+  }
+}
