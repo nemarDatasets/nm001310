@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cortical Oscillatory Dysfunction in Parkinson Disease During Movement Activation and Inhibition",
-  "description": "Magnetoencephalography (CTF 275-channel) recordings from 36 older adults, 18 with mild-to-moderate Parkinson disease on medication and 18 age-matched healthy controls, performing a cued/uncued arrow task that probes motor response activation and inhibition. Each participant completed three runs, giving 108 recordings. The data were converted from the original CTF format to BIDS-MEG .fif files to study cortical oscillatory dysfunction in Parkinson disease.",
-  "methods_description": "Whole-head 275-channel CTF MEG was recorded at 1200 Hz with synthetic 3rd-order gradiometer correction. Participants performed a visual cue-target arrow task with bilateral, matched unilateral, un-cued activation, and cued inhibition conditions, responding with left, right, or bilateral index-finger button presses. Original CTF .ds recordings were converted to header-anonymized .fif files using MNE-Python and MNE-BIDS.",
+  "description": "Magnetoencephalography (CTF 275-channel) recordings from 36 older adults, comprising 18 patients with mild-to-moderate Parkinson disease on medication and 18 age-matched healthy controls. Participants performed a cued/uncued arrow task probing response activation and inhibition, with three runs per participant. The data were converted from the original CTF format to BIDS-MEG .fif files to study cortical oscillatory dysfunction in Parkinson disease.",
+  "methods_description": "MEG was recorded with a whole-head CTF 275-channel system at 1200 Hz with synthetic 3rd-order gradiometers. Participants performed a visual cue-target arrow task with bilateral, unilateral, un-cued activation and cued inhibition conditions, responding with index-finger button presses. Original CTF .ds recordings were converted to header-anonymized .fif files using MNE-Python and MNE-BIDS.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,13 +39,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
+      "term": "neural oscillations"
+    },
+    {
       "term": "response inhibition"
     },
     {
       "term": "movement activation"
-    },
-    {
-      "term": "neural oscillations"
     }
   ],
   "related_identifiers": [
@@ -83,7 +83,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "1a013d1fa3b0d7410b33b2904629ef28ffd7474018f4d91d6869777444817649"
+  "source_hash": "06ae245b66be3a415dc68363857462b14b7b1e3d20df858b3395586ffb2b6d22"
 }
