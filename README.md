@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001310-blue)](https://doi.org/10.82901/nemar.nm001310)
+
 # Cortical Oscillatory Dysfunction in Parkinson Disease During Movement Activation and Inhibition
 
 ## Overview
