@@ -1,2 +1,5 @@
+1.0.1 2026-12-15
+  - Verified committed identifier screen (108/108 FIF MEG recordings clean) and BIDS metadata for publication.
+
 1.0.0 2026-12-06
   - Initial BIDS-MEG FIF conversion (header-anonymized from CTF .ds, 36 subjects, 108 runs) from GIN 10.12751/g-node.nb35ss.
