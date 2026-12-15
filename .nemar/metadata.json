@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Cortical Oscillatory Dysfunction in Parkinson Disease During Movement Activation and Inhibition",
+  "description": "Magnetoencephalography (CTF 275-channel) recordings from 36 older adults, 18 with mild-to-moderate Parkinson disease on medication and 18 age-matched healthy controls, performing a cued/uncued arrow task that probes motor response activation and inhibition. Each participant completed three runs, giving 108 recordings. The data were converted from the original CTF format to BIDS-MEG .fif files to study cortical oscillatory dysfunction in Parkinson disease.",
+  "methods_description": "Whole-head 275-channel CTF MEG was recorded at 1200 Hz with synthetic 3rd-order gradiometer correction. Participants performed a visual cue-target arrow task with bilateral, matched unilateral, un-cued activation, and cued inhibition conditions, responding with left, right, or bilateral index-finger button presses. Original CTF .ds recordings were converted to header-anonymized .fif files using MNE-Python and MNE-BIDS.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Elizabeth Disbrow": {
       "orcid": "0000-0002-2133-3221",
@@ -19,6 +24,30 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "response inhibition"
+    },
+    {
+      "term": "movement activation"
+    },
+    {
+      "term": "neural oscillations"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.12751/g-node.nb35ss",
@@ -41,14 +70,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Cortical Oscillatory Dysfunction in Parkinson Disease During Movement Activation and Inhibition",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "193 GB (110 files)"
   ],
@@ -59,31 +85,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "Magnetoencephalography (CTF 275-channel) recordings from 36 older adults, comprising 18 patients with mild-to-moderate Parkinson disease on medication and 18 age-matched healthy controls. Participants performed a cued/uncued arrow task probing response activation and inhibition, with three runs per participant. The dataset supports study of cortical oscillatory dysfunction in Parkinson disease and has been converted to BIDS-MEG with .fif files.",
-  "methods_description": "Whole-head 275-channel CTF MEG was recorded at 1200 Hz with synthetic 3rd-order gradiometer. Participants performed a visual cue-target arrow task with bilateral, unilateral, un-cued activation and cued inhibition conditions, responding with left, right or bilateral index-finger button presses. Original CTF .ds data were converted to header-anonymized .fif files using MNE-Python and MNE-BIDS.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "response inhibition"
-    },
-    {
-      "term": "neural oscillations"
-    },
-    {
-      "term": "motor activation"
-    }
-  ],
-  "source_hash": "c687bffe25254ffe71b3ce53e1afab4ed21d25310cdd541bc64f9665c4f82e29"
+  "source_hash": "1a013d1fa3b0d7410b33b2904629ef28ffd7474018f4d91d6869777444817649"
 }
